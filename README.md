@@ -89,7 +89,7 @@ fraud-detection-ml/
 
 ### 1️⃣ Clone Repo
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/Huzaifacode-dot/Fraud_detection_system.git
 cd fraud-detection-ml
 
 2️⃣ Install Dependencies    
